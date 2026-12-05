@@ -1,0 +1,6 @@
+{
+  "name": "Lonkatech",
+  "description": "Business VoIP, cloud communications and connectivity solutions for South African businesses in Fourways, Johannesburg.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

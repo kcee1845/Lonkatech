@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en-ZA">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      window.addEventListener(
+        'error',
+        function (event) {
+          if (event && typeof event.filename === 'string' && event.filename.indexOf('chrome-extension://') === 0) {
+            event.preventDefault();
+            event.stopImmediatePropagation();
+          }
+        },
+        true
+      );
+    </script>
+    <title>Business VoIP &amp; Communications South Africa | Lonkatech</title>
+    <meta
+      name="description"
+      content="Explore business VoIP, cloud PBX and connectivity solutions with Lonkatech in Fourways, Johannesburg."
+    />
+    <link rel="canonical" href="https://www.lonkatech.co.za/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Lonkatech" />
+    <meta property="og:locale" content="en_ZA" />
+    <meta property="og:url" content="https://www.lonkatech.co.za/" />
+    <meta property="og:title" content="Business VoIP &amp; Communications South Africa | Lonkatech" />
+    <meta
+      property="og:description"
+      content="Explore business VoIP, cloud PBX and connectivity solutions with Lonkatech in Fourways, Johannesburg."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Business VoIP &amp; Communications South Africa | Lonkatech" />
+    <meta
+      name="twitter:description"
+      content="Explore business VoIP, cloud PBX and connectivity solutions with Lonkatech in Fourways, Johannesburg."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-white text-[#202532] antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
