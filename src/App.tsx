@@ -5,6 +5,7 @@ import { HomePage } from './pages/HomePage';
 import { AboutPage } from './pages/AboutPage';
 import { ServicesPage } from './pages/ServicesPage';
 import { ContactPage } from './pages/ContactPage';
+import { LegalPage } from './pages/LegalPage';
 
 function ScrollManager() {
   const { pathname, hash } = useLocation();
@@ -37,6 +38,9 @@ export default function App() {
           <Route path="/about" element={<AboutPage />} />
           <Route path="/services" element={<ServicesPage />} />
           <Route path="/contact" element={<ContactPage />} />
+          <Route path="/privacy-policy" element={<LegalPage type="privacy-policy" />} />
+          <Route path="/disclaimer" element={<LegalPage type="disclaimer" />} />
+          <Route path="/terms-of-use" element={<LegalPage type="terms-of-use" />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </Layout>

@@ -80,6 +80,33 @@ export default defineConfig(() => {
               canonical: 'https://www.lonkatech.co.za/contact',
               breadcrumb: 'Contact Us',
             },
+            {
+              route: '/privacy-policy',
+              dir: 'privacy-policy',
+              title: 'Privacy Policy | Lonkatech',
+              description:
+                'Provisional privacy and POPIA information notice for enquiries submitted through the Lonkatech website.',
+              canonical: 'https://www.lonkatech.co.za/privacy-policy',
+              breadcrumb: 'Privacy Policy',
+            },
+            {
+              route: '/disclaimer',
+              dir: 'disclaimer',
+              title: 'Disclaimer | Lonkatech',
+              description:
+                'General website disclaimer regarding Lonkatech business communications solutions, service availability and quotations.',
+              canonical: 'https://www.lonkatech.co.za/disclaimer',
+              breadcrumb: 'Disclaimer',
+            },
+            {
+              route: '/terms-of-use',
+              dir: 'terms-of-use',
+              title: 'Terms of Use | Lonkatech',
+              description:
+                'Website terms of use governing access to and enquiries through the Lonkatech website.',
+              canonical: 'https://www.lonkatech.co.za/terms-of-use',
+              breadcrumb: 'Terms of Use',
+            },
           ];
 
           const escapeHtml = (value: string) =>

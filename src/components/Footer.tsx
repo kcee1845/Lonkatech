@@ -1,6 +1,11 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight, Mail, MapPin, Phone } from 'lucide-react';
-import { FOOTER_COMPANY_LINKS, FOOTER_SOLUTION_LINKS, SITE_CONFIG } from '../config/site';
+import {
+  FOOTER_COMPANY_LINKS,
+  FOOTER_LEGAL_LINKS,
+  FOOTER_SOLUTION_LINKS,
+  SITE_CONFIG,
+} from '../config/site';
 import { BrandWordmark } from './BrandWordmark';
 
 export function Footer() {
@@ -140,15 +145,28 @@ export function Footer() {
           </div>
         </div>
 
-        {/* Provisional privacy notice & copyright */}
-        <div className="border-t border-white/15 pt-8 space-y-4">
+        {/* Provisional privacy notice, copyright & legal links */}
+        <div className="border-t border-white/15 pt-8 space-y-5">
           <p className="text-xs leading-relaxed text-white/70 max-w-4xl">
             <strong className="font-semibold text-white/90">Provisional enquiry privacy notice:</strong>{' '}
             {SITE_CONFIG.provisionalPrivacyNotice}
           </p>
-          <p className="text-xs text-white/65">
-            &copy; {currentYear} {SITE_CONFIG.brandName}. All rights reserved.
-          </p>
+          <div className="flex flex-col gap-3 pt-2 sm:flex-row sm:items-center sm:justify-between">
+            <p className="text-xs text-white/65">
+              &copy; {currentYear} {SITE_CONFIG.brandName}. All rights reserved.
+            </p>
+            <nav aria-label="Legal links" className="flex flex-wrap items-center gap-x-6 gap-y-2">
+              {FOOTER_LEGAL_LINKS.map((link) => (
+                <Link
+                  key={link.to}
+                  to={link.to}
+                  className="text-xs font-medium text-white/80 transition-colors hover:text-[#4CD2DC] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#159EA8] rounded"
+                >
+                  {link.label}
+                </Link>
+              ))}
+            </nav>
+          </div>
         </div>
       </div>
     </footer>

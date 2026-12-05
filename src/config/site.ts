@@ -17,7 +17,7 @@ export interface NavItem {
 }
 
 export interface RouteSeoMeta {
-  path: '/' | '/about' | '/services' | '/contact';
+  path: '/' | '/about' | '/services' | '/contact' | '/privacy-policy' | '/disclaimer' | '/terms-of-use';
   title: string;
   description: string;
   breadcrumbLabel: string;
@@ -98,6 +98,12 @@ export const FOOTER_SOLUTION_LINKS = [
   { label: 'VoIP handsets', to: '/services#devices' },
 ];
 
+export const FOOTER_LEGAL_LINKS = [
+  { label: 'Privacy Policy', to: '/privacy-policy' },
+  { label: 'Disclaimer', to: '/disclaimer' },
+  { label: 'Terms of Use', to: '/terms-of-use' },
+];
+
 export const DEPARTMENT_OPTIONS: {
   id: DepartmentId;
   label: string;
@@ -165,5 +171,26 @@ export const ROUTE_SEO: Record<RouteSeoMeta['path'], RouteSeoMeta> = {
     description:
       'Contact Lonkatech for business communications enquiries in The Parks, Riversands, Fourways, Johannesburg.',
     breadcrumbLabel: 'Contact Us',
+  },
+  '/privacy-policy': {
+    path: '/privacy-policy',
+    title: 'Privacy Policy | Lonkatech',
+    description:
+      'Provisional privacy and POPIA information notice for enquiries submitted through the Lonkatech website.',
+    breadcrumbLabel: 'Privacy Policy',
+  },
+  '/disclaimer': {
+    path: '/disclaimer',
+    title: 'Disclaimer | Lonkatech',
+    description:
+      'General website disclaimer regarding Lonkatech business communications solutions, service availability and quotations.',
+    breadcrumbLabel: 'Disclaimer',
+  },
+  '/terms-of-use': {
+    path: '/terms-of-use',
+    title: 'Terms of Use | Lonkatech',
+    description:
+      'Website terms of use governing access to and enquiries through the Lonkatech website.',
+    breadcrumbLabel: 'Terms of Use',
   },
 };
