@@ -12,7 +12,7 @@ export function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="mt-16 sm:mt-24 rounded-t-[24px] sm:rounded-t-[32px] bg-[#1D1935] text-white">
+    <footer className="mt-16 sm:mt-24 rounded-t-[24px] sm:rounded-t-[32px] bg-[#26292C] text-white">
       <div className="mx-auto max-w-[1240px] px-5 sm:px-6 lg:px-8 pt-12 sm:pt-16 pb-10">
         {/* Top brand & CTA bar */}
         <div className="flex flex-col gap-6 border-b border-white/15 pb-10 md:flex-row md:items-center md:justify-between">
@@ -20,7 +20,7 @@ export function Footer() {
             <Link
               to="/"
               aria-label="Lonkatech Home"
-              className="inline-flex items-center rounded focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#159EA8]"
+              className="inline-flex items-center rounded focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FF6B6B]"
             >
               <BrandWordmark variant="onDark" className="text-2xl" />
             </Link>
@@ -29,7 +29,7 @@ export function Footer() {
 
           <Link
             to="/contact?department=sales#enquiry"
-            className="inline-flex min-h-[46px] items-center justify-center gap-2 self-start rounded-full bg-[#08747D] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#0A8A95] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4CD2DC] whitespace-nowrap shrink-0 md:self-auto"
+            className="inline-flex min-h-[46px] items-center justify-center gap-2 self-start rounded-full bg-[#C80000] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#DC0000] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF6B6B] whitespace-nowrap shrink-0 md:self-auto"
           >
             <span>Talk to our team</span>
             <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -45,7 +45,7 @@ export function Footer() {
                 <li key={link.to}>
                   <Link
                     to={link.to}
-                    className="inline-block py-0.5 transition-colors hover:text-[#4CD2DC] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#159EA8] rounded"
+                    className="inline-block py-0.5 transition-colors hover:text-[#FF6B6B] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF6B6B] rounded"
                   >
                     {link.label}
                   </Link>
@@ -61,7 +61,7 @@ export function Footer() {
                 <li key={link.to}>
                   <Link
                     to={link.to}
-                    className="inline-block py-0.5 transition-colors hover:text-[#4CD2DC] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#159EA8] rounded"
+                    className="inline-block py-0.5 transition-colors hover:text-[#FF6B6B] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF6B6B] rounded"
                   >
                     {link.label}
                   </Link>
@@ -77,14 +77,14 @@ export function Footer() {
             <div className="mt-4 grid grid-cols-1 gap-6 sm:grid-cols-2">
               <div className="space-y-3 text-sm text-white/75">
                 <div className="flex items-start gap-2.5">
-                  <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#4CD2DC]" aria-hidden="true" />
+                  <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#FF6B6B]" aria-hidden="true" />
                   <p>{SITE_CONFIG.officeAddress}</p>
                 </div>
                 <div className="flex items-center gap-2.5">
-                  <Phone className="h-4 w-4 shrink-0 text-[#4CD2DC]" aria-hidden="true" />
+                  <Phone className="h-4 w-4 shrink-0 text-[#FF6B6B]" aria-hidden="true" />
                   <a
                     href={SITE_CONFIG.telephoneHref}
-                    className="font-semibold text-white hover:text-[#4CD2DC] transition-colors"
+                    className="font-semibold text-white hover:text-[#FF6B6B] transition-colors"
                   >
                     {SITE_CONFIG.telephone}
                   </a>
@@ -96,46 +96,46 @@ export function Footer() {
 
               <ul className="space-y-2 text-sm text-white/75">
                 <li className="flex items-center gap-2">
-                  <Mail className="h-4 w-4 shrink-0 text-[#4CD2DC]" aria-hidden="true" />
+                  <Mail className="h-4 w-4 shrink-0 text-[#FF6B6B]" aria-hidden="true" />
                   <a
                     href={`mailto:${SITE_CONFIG.emails.general}`}
-                    className="hover:text-[#4CD2DC] transition-colors"
+                    className="hover:text-[#FF6B6B] transition-colors"
                   >
                     {SITE_CONFIG.emails.general}
                   </a>
                 </li>
                 <li className="flex items-center gap-2">
-                  <Mail className="h-4 w-4 shrink-0 text-[#4CD2DC]" aria-hidden="true" />
+                  <Mail className="h-4 w-4 shrink-0 text-[#FF6B6B]" aria-hidden="true" />
                   <a
                     href={`mailto:${SITE_CONFIG.emails.sales}`}
-                    className="hover:text-[#4CD2DC] transition-colors"
+                    className="hover:text-[#FF6B6B] transition-colors"
                   >
                     {SITE_CONFIG.emails.sales}
                   </a>
                 </li>
                 <li className="flex items-center gap-2">
-                  <Mail className="h-4 w-4 shrink-0 text-[#4CD2DC]" aria-hidden="true" />
+                  <Mail className="h-4 w-4 shrink-0 text-[#FF6B6B]" aria-hidden="true" />
                   <a
                     href={`mailto:${SITE_CONFIG.emails.support}`}
-                    className="hover:text-[#4CD2DC] transition-colors"
+                    className="hover:text-[#FF6B6B] transition-colors"
                   >
                     {SITE_CONFIG.emails.support}
                   </a>
                 </li>
                 <li className="flex items-center gap-2">
-                  <Mail className="h-4 w-4 shrink-0 text-[#4CD2DC]" aria-hidden="true" />
+                  <Mail className="h-4 w-4 shrink-0 text-[#FF6B6B]" aria-hidden="true" />
                   <a
                     href={`mailto:${SITE_CONFIG.emails.accounts}`}
-                    className="hover:text-[#4CD2DC] transition-colors"
+                    className="hover:text-[#FF6B6B] transition-colors"
                   >
                     {SITE_CONFIG.emails.accounts}
                   </a>
                 </li>
                 <li className="flex items-center gap-2">
-                  <Mail className="h-4 w-4 shrink-0 text-[#4CD2DC]" aria-hidden="true" />
+                  <Mail className="h-4 w-4 shrink-0 text-[#FF6B6B]" aria-hidden="true" />
                   <a
                     href={`mailto:${SITE_CONFIG.emails.partners}`}
-                    className="hover:text-[#4CD2DC] transition-colors"
+                    className="hover:text-[#FF6B6B] transition-colors"
                   >
                     {SITE_CONFIG.emails.partners}
                   </a>
@@ -160,7 +160,7 @@ export function Footer() {
                 <Link
                   key={link.to}
                   to={link.to}
-                  className="text-xs font-medium text-white/80 transition-colors hover:text-[#4CD2DC] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#159EA8] rounded"
+                  className="text-xs font-medium text-white/80 transition-colors hover:text-[#FF6B6B] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF6B6B] rounded"
                 >
                   {link.label}
                 </Link>

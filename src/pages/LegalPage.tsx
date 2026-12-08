@@ -123,14 +123,14 @@ export function LegalPage({ type }: { type: LegalDocumentType }) {
     <>
       <SeoHead route={doc.route} />
 
-      <section className="border-b border-[#E0E5EC] bg-[#F3F5F8] py-12 sm:py-16 lg:py-20">
+      <section className="border-b border-[#E2E5E8] bg-[#F5F6F7] py-12 sm:py-16 lg:py-20">
         <div className="mx-auto max-w-[1240px] px-5 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <p className="text-sm font-semibold text-[#08747D]">{doc.eyebrow}</p>
-            <h1 className="mt-3 text-[34px] sm:text-[44px] font-bold leading-[1.12] text-[#1D1935]">
+            <p className="text-sm font-semibold text-[#C80000]">{doc.eyebrow}</p>
+            <h1 className="mt-3 text-[34px] sm:text-[44px] font-bold leading-[1.12] text-[#26292C]">
               {doc.title}
             </h1>
-            <p className="mt-4 text-base sm:text-lg text-[#526071] leading-relaxed">
+            <p className="mt-4 text-base sm:text-lg text-[#55595E] leading-relaxed">
               {doc.summary}
             </p>
           </div>
@@ -144,12 +144,12 @@ export function LegalPage({ type }: { type: LegalDocumentType }) {
               {doc.sections.map((section) => (
                 <article
                   key={section.heading}
-                  className="rounded-[16px] border border-[#E0E5EC] bg-white p-6 sm:p-8"
+                  className="rounded-[16px] border border-[#E2E5E8] bg-white p-6 sm:p-8"
                 >
-                  <h2 className="text-xl sm:text-2xl font-bold text-[#1D1935]">
+                  <h2 className="text-xl sm:text-2xl font-bold text-[#26292C]">
                     {section.heading}
                   </h2>
-                  <div className="mt-3 space-y-3 text-base text-[#526071] leading-relaxed">
+                  <div className="mt-3 space-y-3 text-base text-[#55595E] leading-relaxed">
                     {section.paragraphs.map((paragraph) => (
                       <p key={paragraph}>{paragraph}</p>
                     ))}
@@ -159,8 +159,8 @@ export function LegalPage({ type }: { type: LegalDocumentType }) {
             </div>
 
             <aside className="lg:col-span-4 space-y-6">
-              <div className="rounded-[16px] border border-[#E0E5EC] bg-[#F3F5F8] p-6">
-                <h2 className="text-base font-bold text-[#1D1935]">Legal documents</h2>
+              <div className="rounded-[16px] border border-[#E2E5E8] bg-[#F5F6F7] p-6">
+                <h2 className="text-base font-bold text-[#26292C]">Legal documents</h2>
                 <nav aria-label="Legal documents" className="mt-4 space-y-2">
                   {FOOTER_LEGAL_LINKS.map((item) => {
                     const isCurrent = item.to === doc.route;
@@ -171,8 +171,8 @@ export function LegalPage({ type }: { type: LegalDocumentType }) {
                         aria-current={isCurrent ? 'page' : undefined}
                         className={`flex items-center justify-between rounded-xl px-4 py-2.5 text-sm font-semibold transition-colors ${
                           isCurrent
-                            ? 'bg-[#1D1935] text-white'
-                            : 'bg-white text-[#1D1935] border border-[#E0E5EC] hover:border-[#08747D] hover:text-[#08747D]'
+                            ? 'bg-[#26292C] text-white'
+                            : 'bg-white text-[#26292C] border border-[#E2E5E8] hover:border-[#C80000] hover:text-[#C80000]'
                         }`}
                       >
                         <span>{item.label}</span>
@@ -183,16 +183,16 @@ export function LegalPage({ type }: { type: LegalDocumentType }) {
                 </nav>
               </div>
 
-              <div className="rounded-[16px] border border-[#E0E5EC] bg-white p-6">
-                <h2 className="text-base font-bold text-[#1D1935]">Need to speak with us?</h2>
-                <p className="mt-2 text-sm text-[#526071] leading-relaxed">
-                  Reach our Fourways team by email or telephone for business enquiries.
+              <div className="rounded-[16px] border border-[#E2E5E8] bg-white p-6">
+                <h2 className="text-base font-bold text-[#26292C]">Need to speak with us?</h2>
+                <p className="mt-2 text-sm text-[#55595E] leading-relaxed">
+                  Reach our Doornfontein team by email or telephone for business enquiries.
                 </p>
                 <div className="mt-4 space-y-2 text-sm">
                   <p>
                     <a
                       href={SITE_CONFIG.telephoneHref}
-                      className="font-semibold text-[#08747D] hover:underline"
+                      className="font-semibold text-[#C80000] hover:underline"
                     >
                       {SITE_CONFIG.telephone}
                     </a>
@@ -200,7 +200,7 @@ export function LegalPage({ type }: { type: LegalDocumentType }) {
                   <p>
                     <a
                       href={`mailto:${SITE_CONFIG.emails.general}`}
-                      className="font-semibold text-[#08747D] hover:underline"
+                      className="font-semibold text-[#C80000] hover:underline"
                     >
                       {SITE_CONFIG.emails.general}
                     </a>
@@ -209,7 +209,7 @@ export function LegalPage({ type }: { type: LegalDocumentType }) {
                 <div className="mt-5">
                   <Link
                     to="/contact#enquiry"
-                    className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-full bg-[#08747D] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#065C63]"
+                    className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-full bg-[#C80000] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#A30000]"
                   >
                     <span>Contact Lonkatech</span>
                     <ArrowRight className="h-4 w-4" aria-hidden="true" />

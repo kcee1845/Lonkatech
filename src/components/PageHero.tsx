@@ -133,8 +133,8 @@ export function PageHero({
 
   const renderAction = (action: HeroAction, isPrimary: boolean) => {
     const className = isPrimary
-      ? 'inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-[#08747D] px-7 py-3 text-base font-semibold text-white shadow-[0_8px_20px_rgba(8,116,125,0.2)] transition-colors hover:bg-[#065C63] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#159EA8] whitespace-nowrap shrink-0'
-      : 'inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full border border-[#1D1935] bg-white px-7 py-3 text-base font-semibold text-[#1D1935] transition-colors hover:bg-[#1D1935] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#159EA8] whitespace-nowrap shrink-0';
+      ? 'inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-[#C80000] px-7 py-3 text-base font-semibold text-white shadow-[0_8px_20px_rgba(200,0,0,0.2)] transition-colors hover:bg-[#A30000] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#DC0000] whitespace-nowrap shrink-0'
+      : 'inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full border border-[#26292C] bg-white px-7 py-3 text-base font-semibold text-[#26292C] transition-colors hover:bg-[#26292C] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#DC0000] whitespace-nowrap shrink-0';
 
     if (action.to.startsWith('#')) {
       return (
@@ -155,7 +155,7 @@ export function PageHero({
 
   return (
     <section
-      className="relative overflow-hidden border-b border-[#E0E5EC] bg-[#F3F5F8] lg:min-h-[520px] flex items-center"
+      className="relative overflow-hidden border-b border-[#E2E5E8] bg-[#F5F6F7] lg:min-h-[520px] flex items-center"
       aria-roledescription="carousel"
       aria-label="Featured Lonkatech highlights"
       onMouseEnter={() => setIsPaused(true)}
@@ -198,14 +198,14 @@ export function PageHero({
           className="pointer-events-none absolute inset-y-0 left-0 w-[22%]"
           style={{
             background:
-              'linear-gradient(90deg, #F3F5F8 0%, rgba(243,245,248,0.92) 24%, rgba(243,245,248,0.42) 60%, rgba(243,245,248,0) 100%)',
+              'linear-gradient(90deg, #F5F6F7 0%, rgba(245,246,247,0.92) 24%, rgba(245,246,247,0.42) 60%, rgba(245,246,247,0) 100%)',
           }}
         />
       </div>
 
       {/* Left solid canvas guarantee behind hero copy */}
       <div
-        className="hidden lg:block absolute inset-y-0 left-0 w-[42.2%] bg-[#F3F5F8]"
+        className="hidden lg:block absolute inset-y-0 left-0 w-[42.2%] bg-[#F5F6F7]"
         aria-hidden="true"
       />
 
@@ -215,11 +215,11 @@ export function PageHero({
             key={currentSlide.id}
             className="animate-[heroSlideIn_0.3s_ease-out]"
           >
-            <p className="text-sm font-semibold text-[#08747D]">{currentSlide.eyebrow}</p>
-            <h1 className="mt-3 text-[34px] sm:text-[44px] lg:text-[52px] font-bold leading-[1.1] text-[#1D1935]">
+            <p className="text-sm font-semibold text-[#C80000]">{currentSlide.eyebrow}</p>
+            <h1 className="mt-3 text-[34px] sm:text-[44px] lg:text-[52px] font-bold leading-[1.1] text-[#26292C]">
               {currentSlide.heading}
             </h1>
-            <p className="mt-5 text-base sm:text-lg text-[#526071] leading-relaxed">
+            <p className="mt-5 text-base sm:text-lg text-[#55595E] leading-relaxed">
               {currentSlide.subheading}
             </p>
             <div className="mt-8 flex flex-col sm:flex-row sm:items-center gap-3.5">
@@ -235,7 +235,7 @@ export function PageHero({
                 type="button"
                 onClick={handlePrev}
                 aria-label="Previous slide"
-                className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#D4DCE5] bg-white text-[#1D1935] transition-colors hover:border-[#08747D] hover:text-[#08747D] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#159EA8]"
+                className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#D5D8DC] bg-white text-[#26292C] transition-colors hover:border-[#C80000] hover:text-[#C80000] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#DC0000]"
               >
                 <ChevronLeft className="h-4 w-4" aria-hidden="true" />
               </button>
@@ -243,7 +243,7 @@ export function PageHero({
                 type="button"
                 onClick={handleNext}
                 aria-label="Next slide"
-                className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#D4DCE5] bg-white text-[#1D1935] transition-colors hover:border-[#08747D] hover:text-[#08747D] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#159EA8]"
+                className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#D5D8DC] bg-white text-[#26292C] transition-colors hover:border-[#C80000] hover:text-[#C80000] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#DC0000]"
               >
                 <ChevronRight className="h-4 w-4" aria-hidden="true" />
               </button>
@@ -260,22 +260,22 @@ export function PageHero({
                     aria-selected={isSelected}
                     aria-label={`Slide ${idx + 1}: ${slide.heading}`}
                     onClick={() => setActiveIndex(idx)}
-                    className={`h-2 rounded-full transition-all duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#159EA8] ${
-                      isSelected ? 'w-8 bg-[#08747D]' : 'w-2.5 bg-[#C7D1DC] hover:bg-[#93A3B5]'
+                    className={`h-2 rounded-full transition-all duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#DC0000] ${
+                      isSelected ? 'w-8 bg-[#C80000]' : 'w-2.5 bg-[#CFD3D8] hover:bg-[#9FA5AD]'
                     }`}
                   />
                 );
               })}
             </div>
 
-            <span className="text-xs font-semibold tracking-wide text-[#526071] tabular-nums">
+            <span className="text-xs font-semibold tracking-wide text-[#55595E] tabular-nums">
               0{activeIndex + 1} / 0{slides.length}
             </span>
           </div>
         </div>
 
         {/* Mobile & tablet matched-aspect high-resolution photograph frame */}
-        <div className="mt-9 lg:hidden relative aspect-[16/10] w-full overflow-hidden rounded-[18px] border border-[#E0E5EC] bg-white">
+        <div className="mt-9 lg:hidden relative aspect-[16/10] w-full overflow-hidden rounded-[18px] border border-[#E2E5E8] bg-white">
           {slides.map((slide, idx) => {
             const active = idx === activeIndex;
             return (

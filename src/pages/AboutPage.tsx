@@ -10,7 +10,7 @@ export function AboutPage() {
       <SeoHead route="/about" />
 
       <PageHero
-        eyebrow="About Lonkatech · Fourways, Johannesburg"
+        eyebrow="About Lonkatech · Doornfontein, Johannesburg"
         heading={ABOUT_CONTENT.hero.heading}
         subheading={ABOUT_CONTENT.hero.subheading}
         primaryCta={{ label: 'Explore our services', to: '/services' }}
@@ -25,21 +25,21 @@ export function AboutPage() {
         <div className="mx-auto max-w-[1240px] px-5 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
             <div className="lg:col-span-6">
-              <p className="text-sm font-semibold text-[#08747D]">Who we are</p>
+              <p className="text-sm font-semibold text-[#C80000]">Who we are</p>
               <h2
                 id="who-we-are-heading"
-                className="mt-2 text-[28px] sm:text-[36px] font-bold text-[#1D1935]"
+                className="mt-2 text-[28px] sm:text-[36px] font-bold text-[#26292C]"
               >
                 {ABOUT_CONTENT.whoWeAre.heading}
               </h2>
-              <div className="mt-5 space-y-4 text-base sm:text-[17px] text-[#526071] leading-relaxed">
+              <div className="mt-5 space-y-4 text-base sm:text-[17px] text-[#55595E] leading-relaxed">
                 {ABOUT_CONTENT.whoWeAre.paragraphs.map((paragraph) => (
                   <p key={paragraph}>{paragraph}</p>
                 ))}
               </div>
             </div>
             <div className="lg:col-span-6">
-              <div className="aspect-[4/3] w-full overflow-hidden rounded-[18px] border border-[#E0E5EC] bg-[#F3F5F8]">
+              <div className="aspect-[4/3] w-full overflow-hidden rounded-[18px] border border-[#E2E5E8] bg-[#F5F6F7]">
                 <img
                   src="/assets/images/about-who-we-are.jpg"
                   alt="Colleagues working together with laptops and documents in a sunlit modern office"
@@ -61,7 +61,7 @@ export function AboutPage() {
         <div className="mx-auto max-w-[1240px] px-5 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
             <div className="order-2 lg:order-1 lg:col-span-6">
-              <div className="aspect-[4/3] w-full overflow-hidden rounded-[18px] border border-[#E0E5EC] bg-[#F3F5F8]">
+              <div className="aspect-[4/3] w-full overflow-hidden rounded-[18px] border border-[#E2E5E8] bg-[#F5F6F7]">
                 <img
                   src="/assets/images/about-culture.jpg"
                   alt="Office specialists wearing communication headsets collaborating at workstation monitors"
@@ -75,14 +75,14 @@ export function AboutPage() {
               </div>
             </div>
             <div className="order-1 lg:order-2 lg:col-span-6">
-              <p className="text-sm font-semibold text-[#08747D]">Our culture</p>
+              <p className="text-sm font-semibold text-[#C80000]">Our culture</p>
               <h2
                 id="our-culture-heading"
-                className="mt-2 text-[28px] sm:text-[36px] font-bold text-[#1D1935]"
+                className="mt-2 text-[28px] sm:text-[36px] font-bold text-[#26292C]"
               >
                 {ABOUT_CONTENT.culture.heading}
               </h2>
-              <div className="mt-5 space-y-4 text-base sm:text-[17px] text-[#526071] leading-relaxed">
+              <div className="mt-5 space-y-4 text-base sm:text-[17px] text-[#55595E] leading-relaxed">
                 {ABOUT_CONTENT.culture.paragraphs.map((paragraph) => (
                   <p key={paragraph}>{paragraph}</p>
                 ))}
@@ -97,21 +97,21 @@ export function AboutPage() {
         <div className="mx-auto max-w-[1240px] px-5 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
             <div className="lg:col-span-6">
-              <p className="text-sm font-semibold text-[#08747D]">Our purpose</p>
+              <p className="text-sm font-semibold text-[#C80000]">Our purpose</p>
               <h2
                 id="our-purpose-heading"
-                className="mt-2 text-[28px] sm:text-[36px] font-bold text-[#1D1935]"
+                className="mt-2 text-[28px] sm:text-[36px] font-bold text-[#26292C]"
               >
                 {ABOUT_CONTENT.purpose.heading}
               </h2>
-              <div className="mt-5 space-y-4 text-base sm:text-[17px] text-[#526071] leading-relaxed">
+              <div className="mt-5 space-y-4 text-base sm:text-[17px] text-[#55595E] leading-relaxed">
                 {ABOUT_CONTENT.purpose.paragraphs.map((paragraph) => (
                   <p key={paragraph}>{paragraph}</p>
                 ))}
               </div>
             </div>
             <div className="lg:col-span-6">
-              <div className="aspect-[4/3] w-full overflow-hidden rounded-[18px] border border-[#E0E5EC] bg-[#F3F5F8]">
+              <div className="aspect-[4/3] w-full overflow-hidden rounded-[18px] border border-[#E2E5E8] bg-[#F5F6F7]">
                 <img
                   src="/assets/images/about-purpose.jpg"
                   alt="Smiling business communications specialist wearing a wired headset with microphone"
@@ -129,13 +129,13 @@ export function AboutPage() {
       </section>
 
       {/* Section 5 — Our values with numbered editorial horizontal rules */}
-      <section className="bg-[#F3F5F8] py-14 sm:py-20 lg:py-24" aria-labelledby="our-values-heading">
+      <section className="bg-[#F5F6F7] py-14 sm:py-20 lg:py-24" aria-labelledby="our-values-heading">
         <div className="mx-auto max-w-[1240px] px-5 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
-            <p className="text-sm font-semibold text-[#08747D]">Our values</p>
+            <p className="text-sm font-semibold text-[#C80000]">Our values</p>
             <h2
               id="our-values-heading"
-              className="mt-2 text-[28px] sm:text-[36px] font-bold text-[#1D1935]"
+              className="mt-2 text-[28px] sm:text-[36px] font-bold text-[#26292C]"
             >
               {ABOUT_CONTENT.values.heading}
             </h2>
@@ -147,16 +147,16 @@ export function AboutPage() {
               return (
                 <div key={item.title} className="flex items-start gap-4">
                   <div className="flex items-center gap-2.5 pt-1.5 shrink-0">
-                    <span className="text-sm font-bold text-[#08747D] tabular-nums">
+                    <span className="text-sm font-bold text-[#C80000] tabular-nums">
                       {num}
                     </span>
-                    <span aria-hidden="true" className="h-px w-8 bg-[#C7D1DC]" />
+                    <span aria-hidden="true" className="h-px w-8 bg-[#CFD3D8]" />
                   </div>
                   <div>
-                    <h3 className="text-xl font-bold text-[#1D1935] leading-snug">
+                    <h3 className="text-xl font-bold text-[#26292C] leading-snug">
                       {item.title}
                     </h3>
-                    <p className="mt-3 text-[15px] text-[#526071] leading-relaxed">
+                    <p className="mt-3 text-[15px] text-[#55595E] leading-relaxed">
                       {item.description}
                     </p>
                   </div>

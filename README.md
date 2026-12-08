@@ -1,6 +1,6 @@
 # Lonkatech Corporate Website
 
-Production-oriented corporate website for **Lonkatech**, a South African business communications brand based in The Parks, Riversands, Fourways, Johannesburg.
+Production-oriented corporate website for **Lonkatech**, a South African business communications brand based at 187 Albertina Sisulu, Doornfontein, Johannesburg, 2094.
 
 ## Routes
 

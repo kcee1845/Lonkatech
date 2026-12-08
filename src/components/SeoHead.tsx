@@ -38,8 +38,9 @@ export function buildStructuredData(route: RouteSeoMeta['path']) {
     description: SITE_CONFIG.positioning,
     address: {
       '@type': 'PostalAddress',
-      streetAddress: 'The Parks, Riversands, Fourways',
+      streetAddress: '187 Albertina Sisulu, Doornfontein',
       addressLocality: 'Johannesburg',
+      postalCode: '2094',
       addressCountry: 'ZA',
     },
     contactPoint: [

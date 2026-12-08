@@ -270,22 +270,22 @@ export function ContactPage() {
                   key={dept.id}
                   className={`flex flex-col justify-between rounded-[16px] border p-6 text-center transition-all duration-150 ${
                     isSelected
-                      ? 'border-[#08747D] bg-[#F3F5F8] shadow-[0_10px_28px_rgba(8,116,125,0.08)]'
-                      : 'border-[#E0E5EC] bg-white hover:border-[#159EA8]'
+                      ? 'border-[#C80000] bg-[#F5F6F7] shadow-[0_10px_28px_rgba(200,0,0,0.08)]'
+                      : 'border-[#E2E5E8] bg-white hover:border-[#DC0000]'
                   }`}
                 >
                   <div className="flex flex-col items-center">
-                    <div className="inline-flex h-14 w-14 items-center justify-center rounded-full bg-[#08747D] text-white shadow-[0_8px_20px_rgba(8,116,125,0.2)]">
+                    <div className="inline-flex h-14 w-14 items-center justify-center rounded-full bg-[#C80000] text-white shadow-[0_8px_20px_rgba(200,0,0,0.2)]">
                       <Icon className="h-6 w-6" aria-hidden="true" />
                     </div>
-                    <h2 className="mt-5 text-xl font-bold text-[#1D1935]">{dept.title}</h2>
-                    <p className="mt-2 text-[15px] text-[#526071]">{dept.description}</p>
+                    <h2 className="mt-5 text-xl font-bold text-[#26292C]">{dept.title}</h2>
+                    <p className="mt-2 text-[15px] text-[#55595E]">{dept.description}</p>
                   </div>
 
-                  <div className="mt-5 space-y-3 pt-4 border-t border-[#E0E5EC]">
+                  <div className="mt-5 space-y-3 pt-4 border-t border-[#E2E5E8]">
                     <a
                       href={`mailto:${dept.email}`}
-                      className="inline-flex items-center justify-center gap-2 text-sm font-medium text-[#08747D] hover:underline break-all"
+                      className="inline-flex items-center justify-center gap-2 text-sm font-medium text-[#C80000] hover:underline break-all"
                     >
                       <Mail className="h-4 w-4 shrink-0" aria-hidden="true" />
                       <span>{dept.email}</span>
@@ -293,7 +293,7 @@ export function ContactPage() {
                     <button
                       type="button"
                       onClick={() => handleSelectDepartmentCard(dept.id)}
-                      className="inline-flex min-h-[42px] w-full items-center justify-center gap-1.5 rounded-full border border-[#1D1935] px-4 py-2 text-sm font-semibold text-[#1D1935] transition-colors hover:bg-[#1D1935] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#159EA8]"
+                      className="inline-flex min-h-[42px] w-full items-center justify-center gap-1.5 rounded-full border border-[#26292C] px-4 py-2 text-sm font-semibold text-[#26292C] transition-colors hover:bg-[#26292C] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#DC0000]"
                     >
                       <span>{isSelected ? 'Selected for enquiry' : `Select ${dept.title}`}</span>
                       <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -311,7 +311,7 @@ export function ContactPage() {
         <div className="mx-auto max-w-[1240px] px-5 sm:px-6 lg:px-8">
           <h2
             id="other-ways-heading"
-            className="text-[26px] sm:text-[34px] font-bold text-[#1D1935] text-center"
+            className="text-[26px] sm:text-[34px] font-bold text-[#26292C] text-center"
           >
             {CONTACT_CONTENT.otherWays.heading}
           </h2>
@@ -320,18 +320,18 @@ export function ContactPage() {
             {CONTACT_CONTENT.otherWays.cards.map((card) => (
               <div
                 key={card.title}
-                className="flex flex-col justify-between rounded-[16px] border border-[#E0E5EC] bg-[#F3F5F8] p-7"
+                className="flex flex-col justify-between rounded-[16px] border border-[#E2E5E8] bg-[#F5F6F7] p-7"
               >
                 <div>
-                  <h3 className="text-xl font-bold text-[#1D1935]">{card.title}</h3>
-                  <p className="mt-2.5 text-[15px] text-[#526071] leading-relaxed">
+                  <h3 className="text-xl font-bold text-[#26292C]">{card.title}</h3>
+                  <p className="mt-2.5 text-[15px] text-[#55595E] leading-relaxed">
                     {card.description}
                   </p>
                 </div>
-                <div className="mt-5 pt-4 border-t border-[#E0E5EC]">
+                <div className="mt-5 pt-4 border-t border-[#E2E5E8]">
                   <a
                     href={`mailto:${card.email}`}
-                    className="inline-flex items-center gap-2 text-sm font-semibold text-[#08747D] hover:underline break-all"
+                    className="inline-flex items-center gap-2 text-sm font-semibold text-[#C80000] hover:underline break-all"
                   >
                     <Mail className="h-4 w-4 shrink-0" aria-hidden="true" />
                     <span>{card.email}</span>
@@ -351,18 +351,18 @@ export function ContactPage() {
         aria-labelledby="enquiry-form-heading"
       >
         <div className="mx-auto max-w-[1240px] px-5 sm:px-6 lg:px-8">
-          <div className="mx-auto max-w-3xl rounded-[20px] border border-[#E0E5EC] bg-white p-6 sm:p-10 shadow-[0_12px_36px_rgba(29,25,53,0.05)]">
+          <div className="mx-auto max-w-3xl rounded-[20px] border border-[#E2E5E8] bg-white p-6 sm:p-10 shadow-[0_12px_36px_rgba(38,41,44,0.05)]">
             <h2
               id="enquiry-form-heading"
-              className="text-[26px] sm:text-[34px] font-bold text-[#1D1935]"
+              className="text-[26px] sm:text-[34px] font-bold text-[#26292C]"
             >
               Send us an enquiry
             </h2>
-            <p className="mt-2.5 text-[15px] text-[#526071]">
+            <p className="mt-2.5 text-[15px] text-[#55595E]">
               Complete the details below to prepare an email enquiry addressed to{' '}
               <a
                 href={`mailto:${selectedDepartmentMeta.email}`}
-                className="font-semibold text-[#08747D] hover:underline"
+                className="font-semibold text-[#C80000] hover:underline"
               >
                 {selectedDepartmentMeta.email}
               </a>
@@ -374,9 +374,9 @@ export function ContactPage() {
                 <div>
                   <label
                     htmlFor="enquiry-full-name"
-                    className="block text-sm font-semibold text-[#1D1935]"
+                    className="block text-sm font-semibold text-[#26292C]"
                   >
-                    Full name <span className="text-[#08747D]">*</span>
+                    Full name <span className="text-[#C80000]">*</span>
                   </label>
                   <input
                     ref={fullNameInputRef}
@@ -392,8 +392,8 @@ export function ContactPage() {
                     }}
                     aria-invalid={Boolean(errors.fullName)}
                     aria-describedby={errors.fullName ? 'error-full-name' : undefined}
-                    className={`mt-2 block w-full rounded-xl border px-4 py-3 text-base text-[#202532] bg-white focus:outline-2 focus:outline-offset-0 focus:outline-[#159EA8] ${
-                      errors.fullName ? 'border-[#B91C1C]' : 'border-[#E0E5EC]'
+                    className={`mt-2 block w-full rounded-xl border px-4 py-3 text-base text-[#24272B] bg-white focus:outline-2 focus:outline-offset-0 focus:outline-[#DC0000] ${
+                      errors.fullName ? 'border-[#B91C1C]' : 'border-[#E2E5E8]'
                     }`}
                   />
                   {errors.fullName && (
@@ -410,7 +410,7 @@ export function ContactPage() {
                 <div>
                   <label
                     htmlFor="enquiry-company"
-                    className="block text-sm font-semibold text-[#1D1935]"
+                    className="block text-sm font-semibold text-[#26292C]"
                   >
                     Company name
                   </label>
@@ -423,7 +423,7 @@ export function ContactPage() {
                     onChange={(e) =>
                       setValues((prev) => ({ ...prev, companyName: e.target.value }))
                     }
-                    className="mt-2 block w-full rounded-xl border border-[#E0E5EC] px-4 py-3 text-base text-[#202532] bg-white focus:outline-2 focus:outline-offset-0 focus:outline-[#159EA8]"
+                    className="mt-2 block w-full rounded-xl border border-[#E2E5E8] px-4 py-3 text-base text-[#24272B] bg-white focus:outline-2 focus:outline-offset-0 focus:outline-[#DC0000]"
                   />
                 </div>
               </div>
@@ -432,9 +432,9 @@ export function ContactPage() {
                 <div>
                   <label
                     htmlFor="enquiry-email"
-                    className="block text-sm font-semibold text-[#1D1935]"
+                    className="block text-sm font-semibold text-[#26292C]"
                   >
-                    Email address <span className="text-[#08747D]">*</span>
+                    Email address <span className="text-[#C80000]">*</span>
                   </label>
                   <input
                     id="enquiry-email"
@@ -449,8 +449,8 @@ export function ContactPage() {
                     }}
                     aria-invalid={Boolean(errors.email)}
                     aria-describedby={errors.email ? 'error-email' : undefined}
-                    className={`mt-2 block w-full rounded-xl border px-4 py-3 text-base text-[#202532] bg-white focus:outline-2 focus:outline-offset-0 focus:outline-[#159EA8] ${
-                      errors.email ? 'border-[#B91C1C]' : 'border-[#E0E5EC]'
+                    className={`mt-2 block w-full rounded-xl border px-4 py-3 text-base text-[#24272B] bg-white focus:outline-2 focus:outline-offset-0 focus:outline-[#DC0000] ${
+                      errors.email ? 'border-[#B91C1C]' : 'border-[#E2E5E8]'
                     }`}
                   />
                   {errors.email && (
@@ -467,7 +467,7 @@ export function ContactPage() {
                 <div>
                   <label
                     htmlFor="enquiry-phone"
-                    className="block text-sm font-semibold text-[#1D1935]"
+                    className="block text-sm font-semibold text-[#26292C]"
                   >
                     Phone number
                   </label>
@@ -484,8 +484,8 @@ export function ContactPage() {
                     }}
                     aria-invalid={Boolean(errors.phone)}
                     aria-describedby={errors.phone ? 'error-phone' : undefined}
-                    className={`mt-2 block w-full rounded-xl border px-4 py-3 text-base text-[#202532] bg-white focus:outline-2 focus:outline-offset-0 focus:outline-[#159EA8] ${
-                      errors.phone ? 'border-[#B91C1C]' : 'border-[#E0E5EC]'
+                    className={`mt-2 block w-full rounded-xl border px-4 py-3 text-base text-[#24272B] bg-white focus:outline-2 focus:outline-offset-0 focus:outline-[#DC0000] ${
+                      errors.phone ? 'border-[#B91C1C]' : 'border-[#E2E5E8]'
                     }`}
                   />
                   {errors.phone && (
@@ -504,9 +504,9 @@ export function ContactPage() {
                 <div>
                   <label
                     htmlFor="enquiry-department"
-                    className="block text-sm font-semibold text-[#1D1935]"
+                    className="block text-sm font-semibold text-[#26292C]"
                   >
-                    Department <span className="text-[#08747D]">*</span>
+                    Department <span className="text-[#C80000]">*</span>
                   </label>
                   <select
                     id="enquiry-department"
@@ -523,8 +523,8 @@ export function ContactPage() {
                     }}
                     aria-invalid={Boolean(errors.department)}
                     aria-describedby={errors.department ? 'error-department' : undefined}
-                    className={`mt-2 block w-full rounded-xl border px-4 py-3 text-base text-[#202532] bg-white focus:outline-2 focus:outline-offset-0 focus:outline-[#159EA8] ${
-                      errors.department ? 'border-[#B91C1C]' : 'border-[#E0E5EC]'
+                    className={`mt-2 block w-full rounded-xl border px-4 py-3 text-base text-[#24272B] bg-white focus:outline-2 focus:outline-offset-0 focus:outline-[#DC0000] ${
+                      errors.department ? 'border-[#B91C1C]' : 'border-[#E2E5E8]'
                     }`}
                   >
                     {DEPARTMENT_OPTIONS.map((dept) => (
@@ -547,7 +547,7 @@ export function ContactPage() {
                 <div>
                   <label
                     htmlFor="enquiry-service"
-                    className="block text-sm font-semibold text-[#1D1935]"
+                    className="block text-sm font-semibold text-[#26292C]"
                   >
                     Service or package of interest
                   </label>
@@ -558,7 +558,7 @@ export function ContactPage() {
                     onChange={(e) =>
                       setValues((prev) => ({ ...prev, serviceInterest: e.target.value }))
                     }
-                    className="mt-2 block w-full rounded-xl border border-[#E0E5EC] px-4 py-3 text-base text-[#202532] bg-white focus:outline-2 focus:outline-offset-0 focus:outline-[#159EA8]"
+                    className="mt-2 block w-full rounded-xl border border-[#E2E5E8] px-4 py-3 text-base text-[#24272B] bg-white focus:outline-2 focus:outline-offset-0 focus:outline-[#DC0000]"
                   >
                     {SERVICE_INTEREST_OPTIONS.map((option) => (
                       <option key={option.value || 'none'} value={option.value}>
@@ -573,11 +573,11 @@ export function ContactPage() {
                 <div className="flex items-center justify-between">
                   <label
                     htmlFor="enquiry-message"
-                    className="block text-sm font-semibold text-[#1D1935]"
+                    className="block text-sm font-semibold text-[#26292C]"
                   >
-                    How can we help? <span className="text-[#08747D]">*</span>
+                    How can we help? <span className="text-[#C80000]">*</span>
                   </label>
-                  <span className="text-xs text-[#526071] tabular-nums">
+                  <span className="text-xs text-[#55595E] tabular-nums">
                     {values.message.length} / {MAX_MESSAGE_LENGTH}
                   </span>
                 </div>
@@ -594,8 +594,8 @@ export function ContactPage() {
                   }}
                   aria-invalid={Boolean(errors.message)}
                   aria-describedby={errors.message ? 'error-message' : undefined}
-                  className={`mt-2 block w-full rounded-xl border px-4 py-3 text-base text-[#202532] bg-white focus:outline-2 focus:outline-offset-0 focus:outline-[#159EA8] ${
-                    errors.message ? 'border-[#B91C1C]' : 'border-[#E0E5EC]'
+                  className={`mt-2 block w-full rounded-xl border px-4 py-3 text-base text-[#24272B] bg-white focus:outline-2 focus:outline-offset-0 focus:outline-[#DC0000] ${
+                    errors.message ? 'border-[#B91C1C]' : 'border-[#E2E5E8]'
                   }`}
                 />
                 {errors.message && (
@@ -622,10 +622,10 @@ export function ContactPage() {
                     }}
                     aria-invalid={Boolean(errors.consent)}
                     aria-describedby={errors.consent ? 'error-consent' : undefined}
-                    className="mt-1 h-5 w-5 shrink-0 rounded border-[#E0E5EC] text-[#08747D] focus:ring-[#159EA8]"
+                    className="mt-1 h-5 w-5 shrink-0 rounded border-[#E2E5E8] text-[#C80000] focus:ring-[#DC0000]"
                   />
-                  <label htmlFor="enquiry-consent" className="text-sm text-[#202532] leading-relaxed">
-                    I agree to be contacted about this enquiry. <span className="text-[#08747D]">*</span>
+                  <label htmlFor="enquiry-consent" className="text-sm text-[#24272B] leading-relaxed">
+                    I agree to be contacted about this enquiry. <span className="text-[#C80000]">*</span>
                   </label>
                 </div>
                 {errors.consent && (
@@ -639,10 +639,10 @@ export function ContactPage() {
                 )}
               </div>
 
-              <div className="rounded-xl border border-[#E0E5EC] bg-[#F3F5F8] p-4 text-sm text-[#526071] leading-relaxed">
-                Selecting <strong className="font-semibold text-[#1D1935]">Prepare email</strong>{' '}
+              <div className="rounded-xl border border-[#E2E5E8] bg-[#F5F6F7] p-4 text-sm text-[#55595E] leading-relaxed">
+                Selecting <strong className="font-semibold text-[#26292C]">Prepare email</strong>{' '}
                 opens an email draft in your email application addressed to{' '}
-                <strong className="font-semibold text-[#1D1935]">
+                <strong className="font-semibold text-[#26292C]">
                   {selectedDepartmentMeta.email}
                 </strong>
                 . You must send the message from your email application to complete your enquiry.
@@ -651,16 +651,16 @@ export function ContactPage() {
               <div className="flex flex-col sm:flex-row sm:items-center gap-4">
                 <button
                   type="submit"
-                  className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-[#08747D] px-8 py-3 text-base font-semibold text-white transition-colors hover:bg-[#065C63] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#159EA8] whitespace-nowrap"
+                  className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-[#C80000] px-8 py-3 text-base font-semibold text-white transition-colors hover:bg-[#A30000] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#DC0000] whitespace-nowrap"
                 >
                   <Mail className="h-4 w-4" aria-hidden="true" />
                   <span>Prepare email</span>
                 </button>
-                <span className="text-sm text-[#526071]">
+                <span className="text-sm text-[#55595E]">
                   Direct email:{' '}
                   <a
                     href={`mailto:${selectedDepartmentMeta.email}`}
-                    className="font-semibold text-[#08747D] hover:underline"
+                    className="font-semibold text-[#C80000] hover:underline"
                   >
                     {selectedDepartmentMeta.email}
                   </a>
@@ -668,7 +668,7 @@ export function ContactPage() {
                   Tel:{' '}
                   <a
                     href={SITE_CONFIG.telephoneHref}
-                    className="font-semibold text-[#08747D] hover:underline"
+                    className="font-semibold text-[#C80000] hover:underline"
                   >
                     {SITE_CONFIG.telephone}
                   </a>
@@ -679,18 +679,18 @@ export function ContactPage() {
                 <div
                   role="status"
                   aria-live="polite"
-                  className="rounded-2xl border border-[#159EA8] bg-[#F3F5F8] p-5 sm:p-6 space-y-4"
+                  className="rounded-2xl border border-[#DC0000] bg-[#F5F6F7] p-5 sm:p-6 space-y-4"
                 >
                   <div>
-                    <h3 className="text-lg font-bold text-[#1D1935]">
+                    <h3 className="text-lg font-bold text-[#26292C]">
                       Email draft prepared for {preparedEmail.departmentLabel}
                     </h3>
-                    <p className="mt-1 text-sm text-[#526071] leading-relaxed">
+                    <p className="mt-1 text-sm text-[#55595E] leading-relaxed">
                       Your message has not been sent automatically. Send the draft in your email
                       application, or copy the details below and email{' '}
                       <a
                         href={`mailto:${preparedEmail.recipientEmail}`}
-                        className="font-semibold text-[#08747D] hover:underline"
+                        className="font-semibold text-[#C80000] hover:underline"
                       >
                         {preparedEmail.recipientEmail}
                       </a>{' '}
@@ -701,7 +701,7 @@ export function ContactPage() {
                   <div className="flex flex-wrap items-center gap-3">
                     <a
                       href={preparedEmail.mailtoHref}
-                      className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full bg-[#1D1935] px-5 py-2 text-sm font-semibold text-white transition-colors hover:bg-[#292440]"
+                      className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full bg-[#26292C] px-5 py-2 text-sm font-semibold text-white transition-colors hover:bg-[#383B3F]"
                     >
                       <Mail className="h-4 w-4" aria-hidden="true" />
                       <span>Open in email app</span>
@@ -709,11 +709,11 @@ export function ContactPage() {
                     <button
                       type="button"
                       onClick={handleCopyEmailText}
-                      className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full border border-[#E0E5EC] bg-white px-5 py-2 text-sm font-semibold text-[#1D1935] transition-colors hover:bg-[#F3F5F8]"
+                      className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full border border-[#E2E5E8] bg-white px-5 py-2 text-sm font-semibold text-[#26292C] transition-colors hover:bg-[#F5F6F7]"
                     >
                       {copiedFallback ? (
                         <>
-                          <Check className="h-4 w-4 text-[#08747D]" aria-hidden="true" />
+                          <Check className="h-4 w-4 text-[#C80000]" aria-hidden="true" />
                           <span>Enquiry text copied</span>
                         </>
                       ) : (
@@ -734,20 +734,20 @@ export function ContactPage() {
       {/* Section 5 — Office */}
       <section id="visit-lonkatech" className="py-10 sm:py-14" aria-labelledby="visit-lonkatech-heading">
         <div className="mx-auto max-w-[1240px] px-5 sm:px-6 lg:px-8">
-          <div className="rounded-[22px] border border-[#E0E5EC] bg-[#F3F5F8] p-7 sm:p-10 lg:p-12">
+          <div className="rounded-[22px] border border-[#E2E5E8] bg-[#F5F6F7] p-7 sm:p-10 lg:p-12">
             <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
               <div className="max-w-2xl">
                 <h2
                   id="visit-lonkatech-heading"
-                  className="text-[26px] sm:text-[34px] font-bold text-[#1D1935]"
+                  className="text-[26px] sm:text-[34px] font-bold text-[#26292C]"
                 >
                   {CONTACT_CONTENT.office.heading}
                 </h2>
-                <div className="mt-4 flex items-start gap-3 text-base sm:text-lg text-[#202532]">
-                  <MapPin className="mt-1 h-5 w-5 shrink-0 text-[#08747D]" aria-hidden="true" />
+                <div className="mt-4 flex items-start gap-3 text-base sm:text-lg text-[#24272B]">
+                  <MapPin className="mt-1 h-5 w-5 shrink-0 text-[#C80000]" aria-hidden="true" />
                   <p>{CONTACT_CONTENT.office.address}</p>
                 </div>
-                <p className="mt-3 text-sm sm:text-base text-[#526071]">
+                <p className="mt-3 text-sm sm:text-base text-[#55595E]">
                   {CONTACT_CONTENT.office.note}
                 </p>
               </div>
@@ -757,7 +757,7 @@ export function ContactPage() {
                   href={SITE_CONFIG.officeMapsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-[#1D1935] px-7 py-3 text-base font-semibold text-white transition-colors hover:bg-[#292440] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#159EA8] whitespace-nowrap"
+                  className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-[#26292C] px-7 py-3 text-base font-semibold text-white transition-colors hover:bg-[#383B3F] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#DC0000] whitespace-nowrap"
                 >
                   <span>{CONTACT_CONTENT.office.ctaLabel}</span>
                   <ExternalLink className="h-4 w-4" aria-hidden="true" />
@@ -766,30 +766,30 @@ export function ContactPage() {
             </div>
 
             <div className="mt-8 grid grid-cols-1 gap-3.5 md:grid-cols-3 text-sm">
-              <div className="rounded-xl border border-[#E0E5EC] bg-white px-5 py-3.5">
-                <span className="block text-xs font-medium text-[#526071]">Telephone</span>
+              <div className="rounded-xl border border-[#E2E5E8] bg-white px-5 py-3.5">
+                <span className="block text-xs font-medium text-[#55595E]">Telephone</span>
                 <a
                   href={SITE_CONFIG.telephoneHref}
-                  className="mt-1 inline-flex items-center gap-1.5 font-semibold text-[#08747D] hover:underline whitespace-nowrap"
+                  className="mt-1 inline-flex items-center gap-1.5 font-semibold text-[#C80000] hover:underline whitespace-nowrap"
                 >
                   <Phone className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                   <span>{SITE_CONFIG.telephone}</span>
                 </a>
               </div>
-              <div className="rounded-xl border border-[#E0E5EC] bg-white px-5 py-3.5">
-                <span className="block text-xs font-medium text-[#526071]">General email</span>
+              <div className="rounded-xl border border-[#E2E5E8] bg-white px-5 py-3.5">
+                <span className="block text-xs font-medium text-[#55595E]">General email</span>
                 <a
                   href={`mailto:${SITE_CONFIG.emails.general}`}
-                  className="mt-1 inline-block font-semibold text-[#08747D] hover:underline whitespace-nowrap"
+                  className="mt-1 inline-block font-semibold text-[#C80000] hover:underline whitespace-nowrap"
                 >
                   {SITE_CONFIG.emails.general}
                 </a>
               </div>
-              <div className="rounded-xl border border-[#E0E5EC] bg-white px-5 py-3.5">
-                <span className="block text-xs font-medium text-[#526071]">Partnerships</span>
+              <div className="rounded-xl border border-[#E2E5E8] bg-white px-5 py-3.5">
+                <span className="block text-xs font-medium text-[#55595E]">Partnerships</span>
                 <a
                   href={`mailto:${SITE_CONFIG.emails.partners}`}
-                  className="mt-1 inline-block font-semibold text-[#08747D] hover:underline whitespace-nowrap"
+                  className="mt-1 inline-block font-semibold text-[#C80000] hover:underline whitespace-nowrap"
                 >
                   {SITE_CONFIG.emails.partners}
                 </a>

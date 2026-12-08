@@ -1,16 +1,16 @@
 @import "tailwindcss";
 
 :root {
-  --lonka-navy: #1d1935;
-  --lonka-navy-secondary: #292440;
-  --lonka-teal: #159ea8;
-  --lonka-teal-accessible: #08747d;
-  --lonka-teal-accessible-hover: #065c63;
+  --lonka-charcoal: #26292c;
+  --lonka-charcoal-secondary: #383b3f;
+  --lonka-red: #dc0000;
+  --lonka-red-accessible: #c80000;
+  --lonka-red-accessible-hover: #a30000;
   --lonka-bg: #ffffff;
-  --lonka-bg-alt: #f3f5f8;
-  --lonka-text: #202532;
-  --lonka-text-muted: #526071;
-  --lonka-border: #e0e5ec;
+  --lonka-bg-alt: #f5f6f7;
+  --lonka-text: #24272b;
+  --lonka-text-muted: #55595e;
+  --lonka-border: #e2e5e8;
   --lonka-max-width: 1240px;
   --lonka-card-radius: 16px;
   --lonka-hero-radius: 22px;
@@ -58,7 +58,7 @@ h2 {
   left: 1rem;
   top: -4rem;
   z-index: 100;
-  background-color: var(--lonka-navy);
+  background-color: var(--lonka-charcoal);
   color: #ffffff;
   padding: 0.75rem 1.25rem;
   border-radius: 9999px;
@@ -69,7 +69,7 @@ h2 {
 
 .skip-link:focus {
   top: 1rem;
-  outline: 2px solid var(--lonka-teal);
+  outline: 2px solid var(--lonka-red);
   outline-offset: 2px;
 }
 

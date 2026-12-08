@@ -8,7 +8,7 @@ interface LayoutProps {
 
 export function Layout({ children }: LayoutProps) {
   return (
-    <div className="flex min-h-screen flex-col bg-white text-[#202532]">
+    <div className="flex min-h-screen flex-col bg-white text-[#24272B]">
       <a href="#main-content" className="skip-link">
         Skip to main content
       </a>

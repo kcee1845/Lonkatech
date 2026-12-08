@@ -177,7 +177,7 @@ export const HOME_CONTENT = {
     {
       id: 'home-faq-location',
       question: 'Where is Lonkatech based?',
-      answer: 'The Parks, Riversands, Fourways, Johannesburg, South Africa.',
+      answer: '187 Albertina Sisulu, Doornfontein, Johannesburg, 2094, South Africa.',
     },
   ] satisfies FaqItem[],
   cta: {
@@ -196,7 +196,7 @@ export const ABOUT_CONTENT = {
     heading: 'Connecting people and businesses',
     paragraphs: [
       'Lonkatech is a South African business communications brand focused on voice, cloud-based telephone systems and connectivity.',
-      'Based in Fourways, Johannesburg, we aim to make the process of choosing business communications clear and straightforward.',
+      'Based in Doornfontein, Johannesburg, we aim to make the process of choosing business communications clear and straightforward.',
     ],
   },
   culture: {
@@ -232,7 +232,7 @@ export const ABOUT_CONTENT = {
     {
       id: 'about-faq-who',
       question: 'Who is Lonkatech?',
-      answer: 'A business communications brand based in Fourways, Johannesburg.',
+      answer: 'A business communications brand based in Doornfontein, Johannesburg.',
     },
     {
       id: 'about-faq-solutions',
@@ -248,7 +248,7 @@ export const ABOUT_CONTENT = {
     {
       id: 'about-faq-office',
       question: 'Where is your office?',
-      answer: 'The Parks, Riversands, Fourways, Johannesburg, South Africa.',
+      answer: '187 Albertina Sisulu, Doornfontein, Johannesburg, 2094, South Africa.',
     },
   ] satisfies FaqItem[],
   cta: {
@@ -484,7 +484,7 @@ export const CONTACT_CONTENT = {
   },
   office: {
     heading: 'Visit Lonkatech',
-    address: 'The Parks, Riversands, Fourways, Johannesburg, South Africa.',
+    address: '187 Albertina Sisulu, Doornfontein, Johannesburg, 2094, South Africa.',
     note: 'Please contact us before visiting to arrange a suitable time.',
     ctaLabel: 'Find our office',
   },

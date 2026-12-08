@@ -49,7 +49,7 @@ export default defineConfig(() => {
               dir: '',
               title: 'Business VoIP & Communications South Africa | Lonkatech',
               description:
-                'Explore business VoIP, cloud PBX and connectivity solutions with Lonkatech in Fourways, Johannesburg.',
+                'Explore business VoIP, cloud PBX and connectivity solutions with Lonkatech in Doornfontein, Johannesburg.',
               canonical: 'https://www.lonkatech.co.za/',
               breadcrumb: 'Home',
             },
@@ -76,7 +76,7 @@ export default defineConfig(() => {
               dir: 'contact',
               title: 'Contact Lonkatech | Sales, Support & Accounts',
               description:
-                'Contact Lonkatech for business communications enquiries in The Parks, Riversands, Fourways, Johannesburg.',
+                'Contact Lonkatech for business communications enquiries at 187 Albertina Sisulu, Doornfontein, Johannesburg, 2094.',
               canonical: 'https://www.lonkatech.co.za/contact',
               breadcrumb: 'Contact Us',
             },
@@ -129,8 +129,9 @@ export default defineConfig(() => {
                   description: 'Business VoIP, cloud communications and connectivity',
                   address: {
                     '@type': 'PostalAddress',
-                    streetAddress: 'The Parks, Riversands, Fourways',
+                    streetAddress: '187 Albertina Sisulu, Doornfontein',
                     addressLocality: 'Johannesburg',
+                    postalCode: '2094',
                     addressCountry: 'ZA',
                   },
                 },
@@ -220,6 +221,9 @@ export default defineConfig(() => {
       },
     },
     server: {
+      port: 3000,
+      host: '0.0.0.0',
+      allowedHosts: true as const,
       // HMR is disabled in AI Studio via DISABLE_HMR env var.
       // Do not modify—file watching is disabled to prevent flickering during agent edits.
       hmr: process.env.DISABLE_HMR !== 'true',

@@ -29,9 +29,9 @@ export const SITE_CONFIG = {
   positioning: 'Business VoIP, cloud communications and connectivity',
   market: 'South African businesses',
   domain: 'https://www.lonkatech.co.za',
-  officeAddress: 'The Parks, Riversands, Fourways, Johannesburg, South Africa',
+  officeAddress: '187 Albertina Sisulu, Doornfontein, Johannesburg, 2094, South Africa',
   officeMapsUrl:
-    'https://www.google.com/maps/search/?api=1&query=The+Parks+Riversands+Fourways+Johannesburg+South+Africa',
+    'https://www.google.com/maps/search/?api=1&query=187+Albertina+Sisulu+Doornfontein+Johannesburg+2094+South+Africa',
   telephone: '087 152 7105',
   telephoneHref: 'tel:0871527105',
   telephoneE164: '+27871527105',
@@ -148,7 +148,7 @@ export const ROUTE_SEO: Record<RouteSeoMeta['path'], RouteSeoMeta> = {
     path: '/',
     title: 'Business VoIP & Communications South Africa | Lonkatech',
     description:
-      'Explore business VoIP, cloud PBX and connectivity solutions with Lonkatech in Fourways, Johannesburg.',
+      'Explore business VoIP, cloud PBX and connectivity solutions with Lonkatech in Doornfontein, Johannesburg.',
     breadcrumbLabel: 'Home',
   },
   '/about': {
@@ -169,7 +169,7 @@ export const ROUTE_SEO: Record<RouteSeoMeta['path'], RouteSeoMeta> = {
     path: '/contact',
     title: 'Contact Lonkatech | Sales, Support & Accounts',
     description:
-      'Contact Lonkatech for business communications enquiries in The Parks, Riversands, Fourways, Johannesburg.',
+      'Contact Lonkatech for business communications enquiries at 187 Albertina Sisulu, Doornfontein, Johannesburg, 2094.',
     breadcrumbLabel: 'Contact Us',
   },
   '/privacy-policy': {
